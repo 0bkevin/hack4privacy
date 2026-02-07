@@ -1,0 +1,17 @@
+{
+  "name": "rhizome",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm -C apps/web dev",
+    "build": "pnpm -C apps/web build",
+    "lint": "pnpm -C apps/web lint",
+    "contracts:test": "forge test -C packages/contracts",
+    "contracts:build": "forge build -C packages/contracts"
+  },
+  "packageManager": "pnpm@9.12.0"
+}

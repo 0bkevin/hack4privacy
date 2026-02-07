@@ -1,0 +1,14 @@
+{
+  "name": "@rhizome/settlement-worker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@iexec/web3mail": "^1.7.2",
+    "dotenv": "^17.2.2",
+    "viem": "^2.45.1"
+  }
+}

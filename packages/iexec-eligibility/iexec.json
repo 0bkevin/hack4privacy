@@ -1,0 +1,9 @@
+{
+  "app": {
+    "name": "rhizome-eligibility",
+    "type": "TEE",
+    "multiaddr": "dockerhub://your-org/rhizome-eligibility:latest",
+    "checksum": ""
+  },
+  "owner": "0x0000000000000000000000000000000000000000"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@rhizome/iexec-eligibility",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "trigger": "node trigger-eligibility.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "iexec": "^8.18.0"
+  }
+}

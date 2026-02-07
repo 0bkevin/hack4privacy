@@ -1,0 +1,9 @@
+{
+  "app": {
+    "name": "rhizome-auditor",
+    "type": "TEE",
+    "multiaddr": "dockerhub://your-org/rhizome-auditor:latest",
+    "checksum": ""
+  },
+  "owner": "0x0000000000000000000000000000000000000000"
+}
